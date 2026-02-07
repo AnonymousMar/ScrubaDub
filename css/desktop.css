@@ -1,0 +1,359 @@
+@media (min-width: 769px) {
+.header{
+    width: 600px;
+}
+.logo img{
+    width: 140px;
+}
+.navigation-menu{
+    gap: 20px;
+}
+.navigation-list{
+    font-size: 20px;
+}
+ .icon-a{
+    display: none;
+  }
+/*About us*/
+.left-side-for-legacy p{
+    font-size: 18px;
+    line-height: 34px;
+} 
+.legacy-img img {
+    width: 300px;
+}
+.family-img img{
+    width: 300px;
+}
+.family-text-information p{
+    font-size: 18px;
+    line-height: 34px;
+} 
+.legacy-img-right{
+    align-items: flex-start;
+}
+.first-img{
+    width: 300px;
+}
+.second-img{
+    width: 300px;
+}
+.div-legaly-flex{
+    gap: 30px;
+}
+.family-scrubadub {
+    gap: 30px;
+}
+.text-for-information p{
+    font-size: 18px;
+}
+.img-div{
+    width: 320px;
+}
+.values-img img {
+    width: 319px;
+    height: 351px;
+}
+.values-information-text p{
+    font-size: 18px;
+    line-height: 34px;
+}
+.flex-div-values{
+    padding-left: 0px;
+    gap: 30px;
+}
+.icons-section img{
+    width: 40px;
+    height: 40px;
+}
+.icons-section h3{
+    font-size: 24px;
+    line-height: 36px;
+}
+.icons-section p{
+    font-size: 16px;
+}
+.img-for-benefits {
+    width: 408px;
+    height: 377px;
+}
+.section-for-our-benefits{
+    padding-left: 0px;
+}
+.custom-list ul li::before {
+    width: 15px;
+    height: 15px;
+}
+.custom-list ul li span {
+    font-size: 20px;
+}
+.custom-list ul li{
+    font-size: 16px;
+    line-height: 30px;
+} 
+.flex-benefits-h2 {
+    margin-bottom: 15px;
+}
+.img-jorney-with-scrubadub img {
+    width: 380px;
+    height: 350px;
+}
+.img-jorney-with-scrubadub{
+    padding-left: 0px;
+}
+.div-h2-career h2 {
+    font-size: 36px;
+}
+.div-h2-career{
+    width: 335px;
+}
+.button-size{
+    width: 250px !important;
+}
+.img-career{
+    width: 504px;
+    height: 415px;
+}
+.footer-bottom{
+    padding-left: 0px;
+    padding-right: 0px;
+}
+.footer-bottom p {
+    font-size: 16px;
+}
+.center h3{
+    font-size: 24px;
+    line-height: 44px;
+}
+.text-for-jorney-with-scrubadub h3 {
+    font-size: 30px;
+    line-height: 40px;
+    padding-bottom: 15px;
+    padding-top: 0px;
+}
+/*Services*/
+.div-for-our-services-right img{
+    width: 326px;
+    height:357px;
+}
+.div-for-our-services-left p{
+    font-size: 18px;
+}
+.img-flix-our-services img{
+    width:209px;
+    height:300px ;
+}
+.div-for-text-details p{
+    font-size: 16px;
+}
+.left-for-wash img {
+    width: 349px;
+    height: 450px;
+}
+.div-for-wash-short-description{
+    min-width: 300px;
+}
+.div-for-wash-short-description h2{
+    font-size: 36px;
+}
+.div-for-wash-short-description p {
+    font-size: 18px;
+}
+.ul-for-wash li::before{
+    font-size: 24px;
+}
+.ul-for-wash span {
+    font-size: 28px;
+}
+.main-text-for-exterior-services h3 {
+    font-size: 28px;
+}
+.img-flix-exterior-services img{
+    width: 200px;
+    height: 200px;
+}
+.img-for-express-car-wash img{
+    width: 433px;
+    height: 334px;
+}
+.exterior-services-description-flex span {
+    font-size: 28px;
+}
+.exterior-services-description-flex p{
+    font-size: 20px;
+}
+.main-text-for-interior-services{
+    width: 700px;
+}
+.main-text-for-interior-services h3 {
+    font-size: 28px;
+}
+
+.text-about-professional-detailing-services{
+    width: 480px;
+}
+.text-about-professional-detailing-services h2{
+    font-size: 38px;
+    line-height: 44px;
+}
+.button-size-big{
+    width: 370px;
+}
+.img-for-professional-detailing-services {
+    height: 377px;
+}
+.svg{
+    width: 200px;
+}
+.custom-list {
+    width: 433px;
+}
+.flex-express-car-wash {
+    gap: 15px;
+}
+.custom-list h3{
+    font-size: 24px;
+}
+.custom-list h2{
+    font-size: 36px;
+    line-height: 44px;
+}
+.custom-list ul li{
+    margin-bottom: 0px;
+}
+.div-for-wash-short-description-table{
+    display: none;
+}
+
+/*Index.html*/
+.text-section h4{
+    font-size: 24px;
+}
+.text-for-button {
+    font-size: 24px;
+}
+.h3-location{
+    font-size: 24px;
+    line-height: 36px;
+}
+.color-for-p{
+    font-size: 15px;
+}
+.text-for-location2 {
+    font-size: 18px;
+}
+.input-for-location {
+    width: 180px;
+}
+.buton-for-form {
+    width: 160px;
+}
+.box-with-description {
+    width: 700px;
+}
+.box-for-mission{
+    width: 700px;
+}
+.left-column img, .right-vertical img{
+    width: 150px;
+}
+.left-column{
+    border: none;
+}
+.top-images img{
+    width: 180px;
+}
+.services-description{
+    width: 400px;
+}
+.text-ul {
+    font-size: 20px;
+}
+.services-description{
+    padding-left: 0px;
+}
+.image-3{
+    width: 400px;
+}
+.image-box{
+    width: 160px;
+    height: 200px;
+}
+.services-description{
+    margin-left: 0px;
+}
+.service-box{
+    flex-wrap: nowrap;
+}
+.image-column{
+    padding-right: 0px;
+}
+.section-for-choosing-in-pricing {
+    width: 700px;
+}
+.a-none-style {
+    font-size: 20px;
+}
+.h1-for-title-for-price {
+    font-size: 70px;
+}
+.p-text{
+    font-size: 20px;
+}
+.bottom-caption p{
+    font-size: 20px;
+}
+.content-for-social-media {
+   justify-content: space-between;
+}
+
+.top-image img{
+    width: 300px;
+}
+.text-section{
+    width: 600px;
+}
+.images{
+    width: 400px;
+    height: 400px;
+}
+.block-for-rating{
+    width: 100px;
+}
+.slick-slide img {
+    width: 30px;
+}
+.right-side-for-container p {
+    font-size: 18px;
+}
+.contactform-container{
+    flex-direction: column;
+    align-items: center;
+}
+.form-div{
+    margin-right: 0px;
+}
+.content-for-social-media{
+    flex-wrap: nowrap;
+}
+.text-in-form-for-input {
+    width: 400px;
+}
+.text-in-form-for-big-input{
+    width: 400px;
+}
+.button-for-big-form {
+    width: 300px !important;
+}
+.container-for-text-in-contactform h1{  
+    font-size: 40px;
+    line-height: 35px;
+}
+.container-for-text-in-contactform{
+    width: auto;
+    height: 250px;
+}
+.service-box{
+    justify-content: center;
+}
+}

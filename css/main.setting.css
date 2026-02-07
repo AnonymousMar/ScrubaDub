@@ -1,0 +1,71 @@
+html {
+  scroll-behavior: smooth;
+}
+body{
+    margin: 0;
+}
+ul{
+    margin-top: 0%;
+    margin-bottom: 0%;
+    padding-left: 0%;
+    padding-right: 0%;
+}
+h1,
+h2,
+h3,
+p{
+    margin-top: 0%;
+    margin-bottom: 0%;
+    padding-left: 0%;
+    padding-right: 0%;
+}
+h1 {
+    font-size: 70px;
+    font-family: " Anton-Regular";
+    line-height: 58px;
+    font-weight: 400;
+     color: var(--color-while);
+}
+h2{
+    font-size: 48px;
+    font-family: "Barlow Semi Condensed-SemiBold";
+    line-height: 58px;   
+    font-weight: 600;
+     color: var(--color-while);
+}
+h3 {
+    font-size: 36px;
+    font-family: "Roboto Slab-Medium";
+    line-height: 48px;
+    font-weight: 400;
+     color: var(--color-while);
+}
+h4,h5,h6{
+    font-size: 30px;
+    font-family: "Exo-Medium";
+    line-height: 40px;
+    font-weight: 400 ;
+    color: var(--color-while);
+    margin: 0;
+    padding: 0;
+}
+button{
+    font-size: 24px;
+    font-family: "Jockey One-Regular";
+    line-height: 34px;
+    font-weight: 400;
+}
+p, a{
+     font-size: 20px;
+    font-family: "Roboto Flex-Light";
+    line-height: 25px;
+    font-weight: 400 ;
+    color: var(--color-while);
+    text-decoration: none;
+}
+.container{
+   margin-left: auto;
+   margin-right: auto;
+   padding-left: 15px;
+   padding-right: 15px;
+}
